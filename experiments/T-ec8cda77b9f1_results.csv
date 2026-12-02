@@ -1,0 +1,2 @@
+ppl,tokens_per_sec,peak_vram_gb,peak_reserved_vram_gb,kv_cache_mb,ppl_degradation_pct,compression_ratio,speedup,layer,approach
+8.134249903015887,22.6623267319494,3.54670336,3.967811584,62.447616,0.8450619581069629,1.9393939393939394,0.7067359949024918,1,Full attention INT8 KV

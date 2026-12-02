@@ -1,0 +1,16 @@
+{
+  "direct_nll": 1.816756248474121,
+  "cached_nll": 1.8168435096740723,
+  "no_eviction_max_logit_diff": 0.171875,
+  "post_eviction_chunk_step_mean_diff": 0.005137682892382145,
+  "post_eviction_chunk_step_max_diff": 0.0380859375,
+  "n_scored_tokens": 61425,
+  "elapsed_seconds": 24.05738432499993,
+  "decode_tokens_per_sec": [
+    30.606899675230732,
+    30.662847582170524,
+    31.0656740905176
+  ],
+  "retained_slots": 1024,
+  "chunk_size": 256
+}

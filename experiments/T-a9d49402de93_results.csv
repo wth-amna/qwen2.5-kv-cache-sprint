@@ -1,0 +1,2 @@
+ppl,tokens_per_sec,peak_vram_gb,peak_reserved_vram_gb,kv_cache_mb,ppl_degradation_pct,compression_ratio,speedup,layer,approach
+8.286582645975015,30.662847582170524,3.524063744,3.936354304,29.360128,2.733620225325417,4.125,0.9562362395021681,2,4 sink + 1020 recent

@@ -1,0 +1,7 @@
+{
+  "n_scored_tokens": 61425,
+  "direct_nll": 1.8095927591288918,
+  "cached_nll": 1.8096716874976153,
+  "max_logit_diff": 0.09765625,
+  "elapsed_seconds": 30.27838587399998
+}

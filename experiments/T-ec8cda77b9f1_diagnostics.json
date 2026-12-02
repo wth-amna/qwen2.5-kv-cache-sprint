@@ -1,0 +1,17 @@
+{
+  "direct_nll": 1.816756248474121,
+  "int8_nll": 1.8235458135604858,
+  "max_logit_diff": 13.5390625,
+  "causality_max_diff": 0.0,
+  "chunk_step_mean_diff": 0.011275498196482658,
+  "chunk_step_max_diff": 0.11328125,
+  "n_scored_tokens": 61425,
+  "elapsed_seconds": 32.221030009999936,
+  "decode_tokens_per_sec": [
+    22.85926227813692,
+    22.48885442974858,
+    22.6623267319494
+  ],
+  "chunk_size": 256,
+  "torch_version": "2.11.0+cu128"
+}

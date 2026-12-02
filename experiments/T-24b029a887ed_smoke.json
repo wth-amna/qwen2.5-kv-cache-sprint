@@ -1,0 +1,11 @@
+{
+  "direct_nll": 1.816756248474121,
+  "policy_nll": 1.816843569278717,
+  "hook_invariance_max_logit_diff": 0.0,
+  "score_repeat_max_diff": 0.0,
+  "post_eviction_chunk_step_mean_diff": 0.004717274568974972,
+  "post_eviction_chunk_step_max_diff": 0.03125,
+  "causal_prefix_max_diff": 0.0,
+  "pilot_seconds": 1.7557035590000396,
+  "pilot_tokens": 4095
+}

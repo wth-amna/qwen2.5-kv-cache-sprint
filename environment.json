@@ -1,0 +1,8 @@
+{
+  "validation_tokens_sha256": "b9ccd2e27487efccd9f8fd0405794f843095b638e46ea4cbbfaee8091d063a0c",
+  "python": "3.12.15",
+  "torch": "2.11.0+cu128",
+  "transformers": "4.48.3",
+  "datasets": "3.2.0",
+  "huggingface_hub": "0.36.2"
+}

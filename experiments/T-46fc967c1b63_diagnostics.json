@@ -1,0 +1,20 @@
+{
+  "direct_nll": 1.816756248474121,
+  "cached_nll": 1.8168435096740723,
+  "no_eviction_max_logit_diff": 0.171875,
+  "post_eviction_chunk_step_mean_diff": 0.004445082042366266,
+  "post_eviction_chunk_step_max_diff": 0.0634765625,
+  "post_eviction_causal_max_diff": 0.0,
+  "n_scored_tokens": 61425,
+  "elapsed_seconds": 24.377698437999925,
+  "decode_tokens_per_sec": [
+    30.167665132792905,
+    30.550644674012275,
+    30.289134646219285
+  ],
+  "retained_slots": 1792,
+  "chunk_size": 256,
+  "torch_version": "2.11.0+cu128",
+  "transformers_version": "4.48.3",
+  "torch_cpu_threads": 8
+}

@@ -1,0 +1,2 @@
+ppl,tokens_per_sec,peak_vram_gb,peak_reserved_vram_gb,kv_cache_mb,ppl_degradation_pct,compression_ratio,speedup,layer,approach
+8.120496235978262,19.947541571808134,3.546108416,3.967811584,58.744832,0.6745496894777103,2.0616371496304557,0.6220740617394658,1,Attention mass: 4 sink + 1532 scored + 512 recent

@@ -1,0 +1,40 @@
+{
+  "timing_order": [
+    "dynamic then static",
+    "static then dynamic",
+    "dynamic then static",
+    "static then dynamic",
+    "dynamic then static",
+    "static then dynamic"
+  ],
+  "torch_cpu_threads": 8,
+  "gpu_processes_before": [],
+  "gpu_processes_after": [
+    "1, 4974"
+  ],
+  "elapsed_seconds": 66.96034976400006,
+  "prompt_tokens": 4096,
+  "steps": 128,
+  "torch_version": "2.11.0+cu128",
+  "transformers_version": "4.48.3",
+  "parity": {
+    "direct_nll_512": 1.816756248474121,
+    "static_nll_512": 1.816559910774231,
+    "static_nll": 1.816559910774231,
+    "dynamic_nll": 1.816843569278717,
+    "parity_positions": [
+      {
+        "end": 256,
+        "mean_logit_diff": 0.004908980336040258,
+        "max_logit_diff": 0.0625
+      },
+      {
+        "end": 512,
+        "mean_logit_diff": 0.004776750225573778,
+        "max_logit_diff": 0.056640625
+      }
+    ],
+    "causal_max_diff": 0.0
+  },
+  "date_utc": "2026-12-01T22:52:10.947321+00:00"
+}

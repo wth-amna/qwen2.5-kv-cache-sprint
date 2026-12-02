@@ -1,0 +1,2 @@
+ppl,tokens_per_sec,peak_vram_gb,peak_reserved_vram_gb,kv_cache_mb,ppl_degradation_pct,compression_ratio,speedup,layer,approach
+8.066040803971111,33.62263243577439,3.608474112,4.022337536,121.110528,-0.0005662069100464961,1.0,1.0485386106554375,1,Full preallocated static KV cache
